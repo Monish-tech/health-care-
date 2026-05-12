@@ -153,10 +153,10 @@ npm run dev
 
 ## 👨‍💻 Author
 
-**Chandan B**
+**Monish**
 
-* LinkedIn: https://www.linkedin.com/in/chandan-b-2950a626a
-* GitHub: https://github.com/Chandu-0604
+* LinkedIn:https://www.linkedin.com/in/monish-u-b477aa338
+* GitHub: https://github.com/Monish-tech/health-care-.git
 
 ---
 
